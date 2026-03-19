@@ -1,0 +1,19 @@
+[deps]
+CairoMakie = "13f3f980-e62b-5c42-98c6-ff1f3baf88f0"
+ComponentArrays = "b0b7db55-cfe3-40fc-9ded-d10e2dbeff66"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+Makie = "ee78f7c6-11fb-53f2-987a-cfe4a2b5a57a"
+MakieIEEE = "e8616988-f157-4046-aa53-ed1324964e18"
+Monviso = "1eb86b62-9073-48e6-9f04-fc5a45567986"
+Pluto = "c3e4b0f8-55cb-11ea-2926-15256bba5781"
+Symbolics = "0c5d862f-8b57-4792-8d23-62f2024744c7"
+Tullio = "bc48ee85-29a4-5162-ae0b-a64e1601d4bc"
+
+[compat]
+CairoMakie = "0.15.5"
+ComponentArrays = "0.15.29"
+LinearAlgebra = "1.11.0"
+Makie = "0.24.5"
+Pluto = "0.20.13"
+Symbolics = "6.48.1"
+Tullio = "0.3.8"
